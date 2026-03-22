@@ -23,7 +23,7 @@ function Counter() {
 
   return (
     <div>
-      <div className="container border" style={{ marginTop: "200px" }}>
+      <div className="container border mt-5">
         <div className="text-center">
           <h1 className='text-primary'>Counter-Application</h1>
           <h1 className='fw-bolder'>{counter}</h1>    
